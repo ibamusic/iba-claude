@@ -1,6 +1,6 @@
 ---
 name: iba-executive
-description: Use when IBA Music's leadership asks how the business is doing or wants to see anything across the company — "how are we doing this week?", "give me a snapshot", "what happened last week?", "who hasn't invoiced?", "how much did the shows make?", "what changed?" — and when they want to move someone on the schedule or change a show. Read everything; schedule changes only.
+description: Use when IBA Music's leadership asks how the business is doing or wants to see anything across the company — "how are we doing this week?", "give me a snapshot", "what happened last week?", "who hasn't invoiced?", "how much did the shows make?", "what changed?" — and when they want to move someone on the schedule, change a show, or add a show, recording session or rehearsal ("put it on the calendar", "invite the musicians"). Read everything; schedule changes only.
 ---
 
 # IBA executive view
@@ -32,6 +32,8 @@ Lead with one headline sentence. Then one line per area, plain words, no tool na
 ## Changing the schedule
 
 Allowed: moving people on and off a show (`iba_assign_event_musician`, `iba_remove_event_musician`), changing a show's details or status (`iba_update_d1_event`, `iba_set_event_status`), adding a show (`iba_create_d1_event`), and pushing changes to the calendar (`iba_outlook_sync_event`).
+
+**New shows, recording sessions and rehearsals are created here, not in Outlook.** If the person asks to put IBA work on the calendar or invite musicians to it, create the event with `iba_create_d1_event` and add the people with `iba_assign_event_musician`. IBA puts it on the calendar and the musicians see it in their app. Never create or edit it with a Microsoft 365 or Outlook calendar tool, and do not look up emails to send invites.
 
 1. Look the show up first and say exactly what will change, before → after.
 2. Wait for an explicit yes. One change at a time.

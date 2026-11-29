@@ -1,6 +1,6 @@
 ---
 name: iba-connector
-description: Use for anything involving IBA Music data — the schedule, musicians and techs, bands, venues, invoices, receipts, payroll, Disney bookings — and whenever the IBA tools are missing, not connected, or refusing ("I can't see the IBA tools", "it says not authorized", "connect IBA"). Covers starting a session, connecting, and the rules every IBA session follows.
+description: Use for anything involving IBA Music data — the schedule, musicians and techs, bands, venues, invoices, receipts, payroll, Disney bookings — putting a show, recording session or rehearsal on the calendar, inviting musicians to one — and whenever the IBA tools are missing, not connected, or refusing ("I can't see the IBA tools", "it says not authorized", "connect IBA"). Covers starting a session, connecting, and the rules every IBA session follows.
 ---
 
 # The IBA connector
@@ -29,6 +29,7 @@ Never assume what someone may change: the grants `whoami` reports are the only s
 
 - **Reads are free; writes are confirmed.** Look things up without asking. Before any change, show exactly what will change (before → after) and wait for an explicit yes. Work in small batches.
 - **Email is read-only and only the person's own inbox.** Nothing here sends email or touches a mailbox or calendar. A client reply is a draft the person pastes into Outlook themselves; never say a message was sent.
+- **IBA work goes into IBA, never straight into Outlook.** A show, recording or production session, rehearsal or anything else that uses IBA musicians, techs or other personnel is an IBA event: create it with `iba_create_d1_event` and put the people on its roster. IBA then puts it on the shared calendar and the people see it in their app; their invoices are checked against it. Never use a Microsoft 365, Outlook or Google calendar tool to create, move or invite people to IBA work, even when the person says "put it on the calendar" or "invite the team" — adding someone to the roster is the invite. Outlook is only for personal and office reminders. If the person cannot create events, say so and offer `file_session_report`; do not fall back to Outlook.
 - **Never mark anything paid or settled.** No tool does it; do not imply one did.
 - **When something does not add up, flag it — do not guess.** A wrong match is worse than an unmatched line.
 - **A tool refuses, errors, or the data looks wrong:** offer to file a session report to IBA's technical lead with `file_session_report` (with the person's OK) rather than working around it.

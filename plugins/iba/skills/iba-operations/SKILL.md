@@ -20,7 +20,7 @@ Schedules, rosters, Disney bookings and client communication. Start with `whoami
 | Who can cover a role | `staffing_check`, `availability_check` |
 | Missing data | `data_gaps` |
 | Change a roster, status or event | the `iba_*` event and roster tools — always after a confirmed plan |
-| Push to the calendar | `iba_outlook_sync_event` after event changes (offer it) |
+| Push to the calendar | `iba_outlook_sync_event` after event changes (offer it). Never create IBA work (shows, recording sessions, rehearsals) with an Outlook calendar tool: create it in IBA and it reaches the calendar from there |
 | Schedule emails waiting for review | the `iba-schedule-triage` skill (`schedule_review_queue`) |
 
 ## Availability means three things
