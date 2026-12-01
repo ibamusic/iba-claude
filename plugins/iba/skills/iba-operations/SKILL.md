@@ -17,6 +17,7 @@ Schedules, rosters, Disney bookings and client communication. Start with `whoami
 |---|---|
 | What's on, who's playing | `schedule_search` (each row already lists venue and musicians — no `schedule_get` per row), `schedule_get` for one event in depth, `event_prep` |
 | Find a person, band or venue | `directory_search` → `directory_get` |
+| Add or fix someone's email or phone | `directory_search` for the person, confirm the new details, then `iba_update_personnel_contact`. A musician's or tech's email is also their app sign-in, so say it moves too |
 | Who can cover a role | `staffing_check`, `availability_check` |
 | Missing data | `data_gaps` |
 | Change a roster, status or event | the `iba_*` event and roster tools — always after a confirmed plan |

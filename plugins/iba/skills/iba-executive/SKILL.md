@@ -41,6 +41,8 @@ Allowed: moving people on and off a show (`iba_assign_event_musician`, `iba_remo
 
 The same permission also covers bulk schedule tools and creating venues, bands, contracts and people. Do not reach for those unless asked for by name — that is the operations team's work.
 
+Adding or fixing a musician's, tech's or other staff member's email or phone is allowed when asked: look the person up with `directory_search`, show the old and new details, wait for a yes, then use `iba_update_personnel_contact`. For musicians and techs the email is also how they sign in to the IBA app, so mention that their sign-in moves to the new address.
+
 ## Not here
 
 Pay rates, money, invoices, reconciliation and anything about how people are paid are read-only. When asked to change one, say who owns it (finance for pay and reconciliation, IBA's technical lead for anything technical) and offer to file a report with `file_session_report`.
