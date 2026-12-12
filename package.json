@@ -1,0 +1,11 @@
+{
+  "name": "iba-claude",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lets OpenCode install this marketplace from GitHub (github:ibamusic/iba-claude): its entry is the loader in opencode/. Claude does not read this file.",
+  "exports": {
+    ".": "./opencode/index.ts",
+    "./server": "./opencode/index.ts"
+  }
+}

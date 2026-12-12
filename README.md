@@ -15,6 +15,10 @@ The plugin and the connector belong to your Claude account, so they also work in
 
 **Claude Code only:** `claude plugin marketplace add ibamusic/iba-claude`, then `claude plugin install iba@iba`, then `/mcp` → IBA → **Authenticate**.
 
+## Use in OpenCode
+
+The same plugin works in OpenCode. Ask OpenCode: *"Add the plugin `github:ibamusic/iba-claude` everywhere"* and approve the request. It loads without a restart: the `iba:*` skills and the IBA connector; sign in with your IBA Microsoft account when OpenCode asks. A clone works too: add its `opencode` folder instead. What carries over: [opencode/README.md](opencode/README.md).
+
 ## What is inside
 
 | Skill | For |

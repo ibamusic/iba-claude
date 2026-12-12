@@ -1,0 +1,11 @@
+{
+  "name": "iba-claude-opencode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode plugin that loads this repository's Claude Code plugin (skills, commands, agents, MCP servers, hooks) from its folder.",
+  "exports": {
+    ".": "./index.ts",
+    "./server": "./index.ts"
+  }
+}
