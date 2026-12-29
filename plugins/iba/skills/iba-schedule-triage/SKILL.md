@@ -16,7 +16,7 @@ Band schedules arrive by email and are ingested into a review queue every few mi
 3. **Read each email** with proposals or findings (`mail_search_inbox`, `mail_get_message`) — the current message only, never the quoted history.
 4. **Verify every night**, not just the parser's diff: `schedule_get` for every event in the email's range, and compare the email's lineup with the live roster.
 5. **Write rosters, removals first:** `iba_remove_event_musician`, then one `iba_assign_event_musicians_bulk` with every add. Report overlap and availability warnings verbatim.
-6. **Record:** `schedule_review_resolve` (applied only for what you wrote; dismissed for what the email no longer supports), then `schedule_review_acknowledge` for findings you handled.
+6. **Record:** `schedule_review_resolve`, one call per event (applied only for what you wrote; dismissed for what the email no longer supports), then `schedule_review_acknowledge` for findings you handled.
 7. **Sync and re-read:** `iba_outlook_sync_pending`, then `schedule_review_queue` again.
 
 ## Never
